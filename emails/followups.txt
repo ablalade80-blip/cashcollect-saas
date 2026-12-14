@@ -1,0 +1,7 @@
+Follow-up 1 (day 3)
+Subject: Re: overdue invoices
+Hi {{first_name}} — quick bump. If late payments are a headache, I can set up CashCollect for {{company}} from one CSV (no calls). Want the 2‑min demo video?
+
+Follow-up 2 (day 7)
+Subject: close the loop
+Hi {{first_name}} — should I close this? If getting invoices paid faster matters this quarter, reply “yes” and I’ll send the setup steps + link.

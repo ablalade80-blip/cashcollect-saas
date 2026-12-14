@@ -1,0 +1,5 @@
+id,customer,email,amount,due,status
+INV-1001,Müller GmbH,buchhaltung@mueller.de,2400,2026-05-20,overdue
+INV-1002,Nordic Foods ApS,ap@nordicfoods.dk,890,2026-06-10,due
+INV-1003,Alpine Bau AG,finance@alpinebau.ch,5200,2026-05-01,overdue
+INV-1004,FreshLogistics BV,admin@freshlogistics.nl,1200,2026-05-28,paid

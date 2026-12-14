@@ -1,0 +1,17 @@
+Betreff: Offene Rechnungen ({{firmenname}}) – automatisch mahnen, ohne Anrufe
+
+Hallo {{vorname}},
+
+kurze Frage: Wie viele Stunden pro Woche verbringt {{firmenname}} damit, überfälligen Rechnungen hinterherzulaufen?
+
+Ich habe CashCollect gebaut: Es importiert Ihre Rechnungen (CSV) und verschickt automatisch höfliche Zahlungserinnerungen per E-Mail – Sie sehen sofort, wer überfällig ist.
+
+• Kein Anruf nötig, Einrichtung per E-Mail
+• 14 Tage kostenlos testen, danach 99 €/Monat
+• Demo-Dashboard: {{dein_link}} (Stripe-Test/Checkout: {{checkout_link}})
+
+Wenn Sie möchten, antworte ich mit einem 2‑min Demo-Video und richte es anhand einer Beispiel-CSV für Sie ein. Passt das?
+
+Viele Grüße
+{{dein_name}}
+CashCollect

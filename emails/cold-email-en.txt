@@ -1,0 +1,17 @@
+Subject: Overdue invoices at {{company}} — automatic reminders (no calls)
+
+Hi {{first_name}},
+
+Quick question: how many hours per week does {{company}} spend chasing overdue invoices?
+
+I built CashCollect: it imports your invoices (CSV) and sends polite, timed payment reminders automatically—so you see what’s overdue and get paid faster.
+
+• No calls, setup by email
+• 14-day free trial, then €99/month
+• Demo dashboard: {{your_link}} (checkout: {{checkout_link}})
+
+If useful, reply “demo” and I’ll send a 2‑min video and set it up from a sample CSV. Worth a look?
+
+Best,
+{{your_name}}
+CashCollect
