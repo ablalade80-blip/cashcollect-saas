@@ -35,13 +35,13 @@ export default function Home() {
           <h2>Starter</h2>
           <div className="price">99 €<span className="muted" style={{fontSize:16}}>/mo</span></div>
           <p>Up to 100 overdue reminders/mo, CSV import, 1 user, email support.</p>
-          <a className="btn" href="/api/checkout?plan=starter">Choose Starter</a>
+          <a className="btn" href="https://buy.stripe.com/test_bJe4gs7aP3Pd3K1cHO9Zm01">Choose Starter</a>
         </div>
         <div className="card" style={{borderColor:'#2f6f5a'}}>
           <h2>Pro</h2>
           <div className="price">299 €<span className="muted" style={{fontSize:16}}>/mo</span></div>
           <p>Unlimited reminders, multi-user, custom templates, priority support.</p>
-          <a className="btn" href="/api/checkout?plan=pro">Choose Pro</a>
+          <a className="btn" href="https://buy.stripe.com/test_bJe4gs7aP3Pd3K1cHO9Zm01">Choose Pro</a>
         </div>
       </section>
 
@@ -53,3 +53,4 @@ export default function Home() {
     </main>
   );
 }
+
